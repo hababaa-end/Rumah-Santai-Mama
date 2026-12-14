@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #8B1E1E;
+  --color-maroon-dark: #6E1616;
+  --color-cream: #FAF6F0;
+  --color-surface: #FFFFFF;
+  --color-gold: #C99A49;
+  --color-espresso: #181615;
+  --color-muted: #5C5552;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: var(--color-espresso);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+  }
+}
+
+/* Custom editorial scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3ece1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7bdb2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8B1E1E;
+}
+
+/* Pure GPU-accelerated infinite marquee */
+@keyframes rsm-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.rsm-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: rsm-marquee 34s linear infinite;
+  will-change: transform;
+}
+
+.rsm-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rsm-marquee-track {
+    animation: none;
+  }
+}
