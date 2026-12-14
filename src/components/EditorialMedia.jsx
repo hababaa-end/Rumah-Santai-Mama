@@ -26,7 +26,12 @@ export function EditorialMedia({
 }) {
   const [failed, setFailed] = useState(false);
 
-  if (!src || failed) {
+  const resolvedSrc =
+    src && src.startsWith('/')
+      ? `${import.meta.env.BASE_URL}${src.slice(1)}`
+      : src;
+
+  if (!resolvedSrc || failed) {
     return (
       <EditorialPlaceholder
         label={label || alt || 'Rumah Santai Mama'}
@@ -42,7 +47,7 @@ export function EditorialMedia({
   return (
     <div className={`relative overflow-hidden bg-[#ECE3D5] ${aspectClass} ${className}`}>
       <img
-        src={src}
+        src={resolvedSrc}
         alt={alt || label || 'Rumah Santai Mama dish'}
         loading={priority ? 'eager' : 'lazy'}
         decoding="async"

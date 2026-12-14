@@ -87,7 +87,7 @@ export function Navbar() {
                 return (
                   <a
                     key={item.label}
-                    href="/#contact"
+                    href={`${import.meta.env.BASE_URL}#contact`}
                     onClick={handleContactClick}
                     className={`relative px-4 py-2 text-sm font-medium transition-colors rounded-full ${
                       active ? 'text-maroon' : 'text-espresso/80 hover:text-espresso'
@@ -216,7 +216,7 @@ export function Navbar() {
                       return (
                         <a
                           key={item.label}
-                          href="/#contact"
+                          href={`${import.meta.env.BASE_URL}#contact`}
                           onClick={handleContactClick}
                           className={`flex items-center justify-between rounded-2xl px-4 py-3 text-base font-medium transition-colors ${
                             active

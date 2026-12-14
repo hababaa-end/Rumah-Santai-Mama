@@ -37,7 +37,7 @@ function AnimatedRoutes() {
 export function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <CartProvider>
           <ScrollManager />
           <div className="min-h-screen bg-cream text-espresso">

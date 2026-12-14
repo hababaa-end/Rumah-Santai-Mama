@@ -2,7 +2,7 @@ export const siteConfig = {
   name: 'Rumah Santai Mama',
   shortName: 'RSM',
   tagline: 'Contemporary Warm Nusantara Bistro',
-  logo: '/images/logo-rsm.png',
+  logo: `${import.meta.env.BASE_URL}images/logo-rsm.png`,
   whatsappNumber: '6281234567890',
   contact: {
     address: 'Jl. Lengkong 23, Ds. Kemaduh, Kec. Baron, Nganjuk, East Java',
