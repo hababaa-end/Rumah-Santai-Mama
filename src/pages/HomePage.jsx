@@ -105,25 +105,11 @@ export function HomePage() {
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-12 sm:px-6 md:py-16 lg:grid-cols-12 lg:gap-10 lg:px-8 lg:py-20">
           {/* Left Editorial Narrative */}
           <div className="lg:col-span-6">
-            <motion.div
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-              className="inline-flex items-center gap-2 rounded-full border border-espresso/12 bg-surface px-3.5 py-1.5 text-xs font-medium text-espresso shadow-2xs"
-            >
-              <span className="h-2 w-2 rounded-full bg-maroon" aria-hidden="true" />
-              <span>Open Daily · Baron, Nganjuk</span>
-              <span className="text-gold" aria-hidden="true">
-                |
-              </span>
-              <span className="text-muted">Since 2018</span>
-            </motion.div>
-
             <motion.h1
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.08 }}
-              className="mt-6 font-serif text-4xl font-semibold leading-[1.08] tracking-tight text-espresso sm:text-5xl lg:text-6xl"
+              transition={{ duration: 0.55, delay: 0.05 }}
+              className="font-serif text-4xl font-semibold leading-[1.08] tracking-tight text-espresso sm:text-5xl lg:text-6xl"
             >
               Warm Nusantara flavors, crafted for{' '}
               <span className="italic text-maroon">unhurried</span> tables.
